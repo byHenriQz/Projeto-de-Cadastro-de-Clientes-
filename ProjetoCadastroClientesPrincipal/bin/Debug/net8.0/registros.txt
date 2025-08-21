@@ -1,0 +1,5 @@
+Pessoa Física- Nome:Henrique, Endereço:rua 4, CPF:43434344, RG:4343434, Valor da compra:12, Valor do imposto:1,2000000476837158, Valor total:13,200000047683716
+Pessoa Juridica- Nome:Henrique, Endereço:rua 5, CNPJ:3232323, Inscrição estadual:32323, Valor da compra:34, Valor do imposto:6,800000190734863, Valor total:40,80000019073486
+Pessoa Física- Nome:Henrique, Endereço:Rua 3, CPF:1,2345679E+10, RG:343434343434, Valor da compra:100, Valor do imposto:10, Valor total:110
+Pessoa Física- Nome:patrick, Endereço:rua 12, CPF:34355350, RG:344353355, Valor da compra:100, Valor do imposto:10, Valor total:110
+Pessoa Física- Nome:, Endereço:, CPF:1,2345679E+10, RG:132234243242, Valor da compra:900, Valor do imposto:90, Valor total:990

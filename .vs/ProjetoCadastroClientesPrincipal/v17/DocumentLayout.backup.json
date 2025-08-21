@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|c:\\users\\ead_dev\\desktop\\projetocadastroclientesprincipal\\projetocadastroclientesprincipal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|solutionrelative:projetocadastroclientesprincipal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|c:\\users\\ead_dev\\desktop\\projetocadastroclientesprincipal\\projetocadastroclientesprincipal\\pessoa_juridica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|solutionrelative:projetocadastroclientesprincipal\\pessoa_juridica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|c:\\users\\ead_dev\\desktop\\projetocadastroclientesprincipal\\projetocadastroclientesprincipal\\pessoa_fisica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|solutionrelative:projetocadastroclientesprincipal\\pessoa_fisica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|c:\\users\\ead_dev\\desktop\\projetocadastroclientesprincipal\\projetocadastroclientesprincipal\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9537E7D5-71FF-4465-9A35-A972AAE94A3B}|ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal.csproj|solutionrelative:projetocadastroclientesprincipal\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pessoa_Fisica.cs",
+              "DocumentMoniker": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Pessoa_Fisica.cs",
+              "RelativeDocumentMoniker": "ProjetoCadastroClientesPrincipal\\Pessoa_Fisica.cs",
+              "ToolTip": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Pessoa_Fisica.cs",
+              "RelativeToolTip": "ProjetoCadastroClientesPrincipal\\Pessoa_Fisica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T21:42:14.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetoCadastroClientesPrincipal\\Program.cs",
+              "ToolTip": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Program.cs",
+              "RelativeToolTip": "ProjetoCadastroClientesPrincipal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T21:41:03.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pessoa_Juridica.cs",
+              "DocumentMoniker": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Pessoa_Juridica.cs",
+              "RelativeDocumentMoniker": "ProjetoCadastroClientesPrincipal\\Pessoa_Juridica.cs",
+              "ToolTip": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Pessoa_Juridica.cs",
+              "RelativeToolTip": "ProjetoCadastroClientesPrincipal\\Pessoa_Juridica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T21:42:43.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Clientes.cs",
+              "DocumentMoniker": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Clientes.cs",
+              "RelativeDocumentMoniker": "ProjetoCadastroClientesPrincipal\\Clientes.cs",
+              "ToolTip": "C:\\Users\\ead_dev\\Desktop\\ProjetoCadastroClientesPrincipal\\ProjetoCadastroClientesPrincipal\\Clientes.cs",
+              "RelativeToolTip": "ProjetoCadastroClientesPrincipal\\Clientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T21:41:50.279Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
